@@ -4,7 +4,7 @@
 # across 404.html, american-dream-datathon.html, business-central-invoice-automation.html, business-central-journal-entry-automation.html, index.html, privacy.html, tahur.html.
 
 /*
-  Content-Security-Policy: default-src 'none'; script-src 'self' https://static.cloudflareinsights.com 'sha256-J0mxW3EVo8nkdd4AoYcZsYHHO0VqlfDKmHhbrefJ0vk=' 'sha256-zwPBWfkWQtKE/PbM/FoOhgdFb3O5Kt6az9xfsvOr64g=' 'sha256-iGQorKau8ApRpqRNI8aGA1MQMSSvP5COPlASkmo7p5s=' 'sha256-9RH0vtE01bnhXKk8V9LzMymO3rMGqcP9XEwMG3ox6fg=' 'sha256-080BsjePE69tNHoOM5EIxaSKO+mgQ+REi3oiVv4FBh4=' 'sha256-2nm9Rafv+q1+WFx6ALF64kS/qs5Dd7my8EeJg0ESG6k=' 'sha256-dNdlBplWR5bDZDI+YCKolkPPL27/gS/a7SNuPT2Lg0A=' 'sha256-sJ0P5rbyLDz8iHx1VN1loRC/Vb1jVPoecfE5CHgPVhc=' 'sha256-Qe7PLaVrYOi7mJxjoDCiFKFoSJgAbV6TS8Yfrfn7l4I='; style-src 'sha256-Hf384kofPUMgAKZ4CH+Coz04gFPu8w+lunfdZSHqDJk=' 'sha256-HQpmPKcSOdx5s0r8RxZK7LdZ4iK0clKJg14Qq8Kmi4A=' 'sha256-GqoXHSDRMEe9Osb0PFqMazils9O0XcKhrKDugC5oxEk=' 'sha256-9Uz7tZ+AxwLZV0owB3oCboEYBe4Nbcz6hHyONCTYXZM='; img-src 'self' data:; font-src 'self'; connect-src 'self' https://cloudflareinsights.com; object-src 'none'; media-src 'none'; frame-src 'none'; worker-src 'none'; manifest-src 'none'; frame-ancestors 'none'; base-uri 'none'; form-action 'none'; upgrade-insecure-requests
+  Content-Security-Policy: default-src 'none'; script-src 'self' https://static.cloudflareinsights.com 'sha256-J0mxW3EVo8nkdd4AoYcZsYHHO0VqlfDKmHhbrefJ0vk=' 'sha256-zwPBWfkWQtKE/PbM/FoOhgdFb3O5Kt6az9xfsvOr64g=' 'sha256-iGQorKau8ApRpqRNI8aGA1MQMSSvP5COPlASkmo7p5s=' 'sha256-9RH0vtE01bnhXKk8V9LzMymO3rMGqcP9XEwMG3ox6fg=' 'sha256-080BsjePE69tNHoOM5EIxaSKO+mgQ+REi3oiVv4FBh4=' 'sha256-0l4F3TiM7/4iEAD92sGDqdncrILAi+Th8BiDrgmsEIA=' 'sha256-dNdlBplWR5bDZDI+YCKolkPPL27/gS/a7SNuPT2Lg0A=' 'sha256-sJ0P5rbyLDz8iHx1VN1loRC/Vb1jVPoecfE5CHgPVhc=' 'sha256-Qe7PLaVrYOi7mJxjoDCiFKFoSJgAbV6TS8Yfrfn7l4I='; style-src 'sha256-Hf384kofPUMgAKZ4CH+Coz04gFPu8w+lunfdZSHqDJk=' 'sha256-HQpmPKcSOdx5s0r8RxZK7LdZ4iK0clKJg14Qq8Kmi4A=' 'sha256-GqoXHSDRMEe9Osb0PFqMazils9O0XcKhrKDugC5oxEk=' 'sha256-9Uz7tZ+AxwLZV0owB3oCboEYBe4Nbcz6hHyONCTYXZM='; img-src 'self' data:; font-src 'self'; connect-src 'self' https://cloudflareinsights.com; object-src 'none'; media-src 'none'; frame-src 'none'; worker-src 'none'; manifest-src 'none'; frame-ancestors 'none'; base-uri 'none'; form-action 'none'; upgrade-insecure-requests
   Strict-Transport-Security: max-age=63072000; includeSubDomains; preload
   X-Frame-Options: DENY
   X-Content-Type-Options: nosniff
@@ -33,3 +33,8 @@
   Cache-Control: public, max-age=604800
 /*.pdf
   Cache-Control: public, max-age=86400
+
+# The page links the resume with a ?v= cache-buster; this header tells search engines
+# every variant is the one plain URL (GSC "Duplicate without user-selected canonical", 2026-11-26).
+/WasiMahin_Resume.pdf
+  Link: <https://wasimahin.com/WasiMahin_Resume.pdf>; rel="canonical"
