@@ -72,7 +72,7 @@
       "name": "Wasi Mahin — Financial Systems Assistant",
       "mainEntity": { "@id": "https://wasimahin.com/#person" },
       "isPartOf": { "@id": "https://wasimahin.com/#website" },
-      "dateModified": "2026-12-19",
+      "dateModified": "2026-12-23",
       "inLanguage": "en-US"
     },
     {
@@ -100,7 +100,7 @@
       "@id": "https://wasimahin.com/#foldate",
       "name": "Foldate",
       "url": "https://github.com/wasimahin/Foldate",
-      "description": "A free, open-source Android app for the Samsung Galaxy Z Fold 8: a fold animation that follows the hinge, an always-on cover screen, and Side Home, a home screen for one half of a split. Designed and tested by Wasi Mahin; Claude, Anthropic's AI, wrote the code.",
+      "description": "A free, open-source Android app for foldable phones: a fold animation that follows the hinge, an always-on cover screen, and Side Home, a home screen for one half of a split. Designed and tested by Wasi Mahin; Claude, Anthropic's AI, wrote the code.",
       "applicationCategory": "UtilitiesApplication",
       "operatingSystem": "Android",
       "license": "https://www.gnu.org/licenses/gpl-3.0.html",
@@ -436,7 +436,7 @@ a:hover{text-decoration-color:var(--amber);}
   <div class="wrap strip-in">
     <span class="strip-mark flap">Wasi Mahin</span>
     <span class="mono flap hide-s">Financial Systems Assistant · CSULB</span>
-    <a class="strip-cta strip-cv" href="WasiMahin_Resume.pdf?v=202612211625" download="WasiMahin_Resume.pdf" aria-label="Download résumé (PDF)">Résumé<span class="strip-dl" aria-hidden="true"> &darr;</span></a>
+    <a class="strip-cta strip-cv" href="WasiMahin_Resume.pdf?v=202612231725" download="WasiMahin_Resume.pdf" aria-label="Download résumé (PDF)">Résumé<span class="strip-dl" aria-hidden="true"> &darr;</span></a>
     <a class="strip-cta" href="#contact">Get in touch</a>
   </div>
 </div>
@@ -452,7 +452,8 @@ a:hover{text-decoration-color:var(--amber);}
         Systems Assistant at <b>Associated Students, Inc.</b>, CSULB, keeping the books for ASI and
         the University Student Union: AI agents and automated workflows, journal entries, accounts
         payable and audit support. Two Python tools I wrote run every day inside <b>Microsoft
-        Dynamics 365 Business Central</b>.</p>
+        Dynamics 365 Business Central</b>. I graduate from CSULB in <b>May 2027</b> with a B.S. in
+        Management Information Systems &amp; Accountancy.</p>
     </div>
     <div class="gate" role="img" aria-label="Portrait of Wasi Mahin"></div>
   </div>
@@ -466,9 +467,9 @@ a:hover{text-decoration-color:var(--amber);}
     <div class="ev-row"><div class="ev-n"><span class="ev-q">Up to </span>95%</div>
       <p class="ev-t">less manual journal entry, extracted from DocuSign PDFs and CashNet Excel
         files with <b>debit/credit structuring</b> and object-code normalisation.</p></div>
-    <div class="ev-row"><div class="ev-n">100%</div>
-      <p class="ev-t">data accuracy across <b>500+ accounts</b>, verified by monthly and ad-hoc
-        internal audits across two entities.</p></div>
+    <div class="ev-row"><div class="ev-n">500+</div>
+      <p class="ev-t">accounts checked in <b>monthly and ad-hoc internal audits</b> across two
+        entities.</p></div>
     <div class="ev-row"><div class="ev-n">70–80%</div>
       <p class="ev-t">faster extraction, validation and reporting pipelines, built with
         <b>Microsoft Copilot</b> and prompt engineering.</p></div>
@@ -506,10 +507,10 @@ a:hover{text-decoration-color:var(--amber);}
       <div class="t-detail"><ul>
         <li>Processed <b>50–100+ vendor invoices a week</b> for 500+ organisations by owning the full
           accounts payable cycle for ASI and USU.</li>
-        <li>Kept <b>100% data accuracy</b> across 500+ accounts through monthly internal audits and
-          2025–26 year-end audit preparation.</li>
-        <li>Raised office efficiency <b>50%</b> by redesigning workflows and training three new
-          hires.</li>
+        <li>Audited <b>500+ accounts</b> every month and prepared reconciliations and schedules for the
+          2025–26 year-end audit.</li>
+        <li>Redesigned workflows the whole team adopted and trained <b>three new hires</b> with SOPs and
+          scenario-based guides.</li>
       </ul></div>
       <div><span class="flag done">Completed</span></div>
     </div>
@@ -565,10 +566,11 @@ a:hover{text-decoration-color:var(--amber);}
         <h3>Snehin Check Request Helper</h3>
         <p class="svc-body">A Python desktop tool that reads vendor invoice PDFs and enters them
           into Microsoft Dynamics 365 Business Central. Built with pdfplumber, PyMuPDF and
-          pyautogui, with <b>no API integration</b>, because none was available.</p>
+          pyautogui, with <b>no API integration</b>: it types into the screen the way a person
+          would.</p>
         <div class="svc-steps">
           <div><span>01</span><p>Parses the invoice PDF and extracts vendor, amount and GL fields.</p></div>
-          <div><span>02</span><p>Validates against the expected structure and flags mismatches.</p></div>
+          <div><span>02</span><p>Shows every field for review and blocks an invoice that was already entered.</p></div>
           <div><span>03</span><p>Drives Business Central directly to enter the record.
             <b>3–5 minutes becomes under 10 seconds.</b></p></div>
         </div>
@@ -584,12 +586,12 @@ a:hover{text-decoration-color:var(--amber);}
       <div>
         <h3>BC Journal Entry Bot</h3>
         <p class="svc-body">Reads DocuSign PDFs and CashNet Excel files and posts structured
-          journal entries. Built with pdfplumber, openpyxl and CustomTkinter, with real-time
-          balance validation.</p>
+          journal entries. Built with pdfplumber, openpyxl and CustomTkinter, with a live
+          balance check.</p>
         <div class="svc-steps">
           <div><span>01</span><p>Extracts entries from two unrelated source formats.</p></div>
           <div><span>02</span><p>Structures debits and credits and normalises object codes.</p></div>
-          <div><span>03</span><p>Validates that the entry balances before it posts.
+          <div><span>03</span><p>Blocks the entry if debits and credits differ.
             <b>Up to 95% less manual entry.</b></p></div>
         </div>
         <a class="svc-link" href="business-central-journal-entry-automation">How it works</a>
@@ -602,15 +604,13 @@ a:hover{text-decoration-color:var(--amber);}
     <div class="svc-row">
       <div class="t-time">2026</div>
       <div>
-        <h3>Month-end close agent</h3>
-        <p class="svc-body">An AI agent for month-end reporting and bank reconciliations. It matches
-          transactions, flags exceptions for a person to review, and gathers the supporting
-          documents each reconciliation needs. I'm building it now and testing it against real
-          closes.</p>
-        <p class="svc-body"><b>No figures yet.</b> Every other number on this page is measured,
-          and this one gets a number after the agent has run on real closes.</p>
+        <h3>Is the American Dream still attainable?</h3>
+        <p class="svc-body">A team analysis of U.S. income adjusted for what things cost in each state,
+          2008 to 2024. After the adjustment, income per person in Washington, DC still buys
+          <b>1.56 times</b> what it buys in Mississippi. It placed <b>3rd of 10 teams</b> at the AIS Annual Datathon 2026.</p>
+        <a class="svc-link" href="american-dream-datathon">See the charts</a>
       </div>
-      <div><span class="flag build">In build</span></div>
+      <div><span class="flag done">3rd of 10</span></div>
     </div>
 
     <div class="board-head cols-3"><span>Since</span><span>Side projects</span><span>Status</span></div>
@@ -619,9 +619,10 @@ a:hover{text-decoration-color:var(--amber);}
       <div class="t-time">2026</div>
       <div>
         <h3>Foldate</h3>
-        <p class="svc-body">A free, open-source Android app for the Galaxy Z Fold 8. It covers the
-          switch between screens with an animation as the phone folds, shows a clock or photos on the
-          cover screen while the phone is open, and puts a home screen in one half of a split. I decided
+        <p class="svc-body">A free, open-source Android app for foldable phones, with <b>20 stars on
+          GitHub</b> and seven public betas in its first 11 days. It covers the switch between screens with
+          an animation as the phone folds, shows a clock, photos or an animated background on the cover
+          screen while the phone is open, and puts a home screen in one half of a split. I decided
           what it does and tested every build on the phone.
           <b>Claude, Anthropic's AI, wrote the code.</b></p>
         <a class="svc-link" href="https://github.com/wasimahin/Foldate"
@@ -643,6 +644,22 @@ a:hover{text-decoration-color:var(--amber);}
       </div>
       <div><span class="flag live">Early access</span></div>
     </div>
+
+    <div class="board-head cols-3"><span>Since</span><span>In build</span><span>Status</span></div>
+
+    <div class="svc-row">
+      <div class="t-time">2026</div>
+      <div>
+        <h3>Month-end close agent</h3>
+        <p class="svc-body">An AI agent for month-end reporting and bank reconciliations. It matches
+          transactions, flags exceptions for a person to review, and gathers the supporting
+          documents each reconciliation needs. I'm building it now and testing it against real
+          closes.</p>
+        <p class="svc-body"><b>No figures yet.</b> It gets a number after the agent has run on real
+          closes.</p>
+      </div>
+      <div><span class="flag build">In build</span></div>
+    </div>
   </div>
 </section>
 
@@ -656,6 +673,14 @@ a:hover{text-decoration-color:var(--amber);}
           President's List, five semesters ·
           <a href="american-dream-datathon">3rd place, AIS Annual Datathon 2026</a></span></div>
       <div><span class="flag live">In progress</span></div>
+    </div>
+    <div class="row cols-3">
+      <div class="t-time">Certificates</div>
+      <div class="t-main">Tableau, SQL and data analysis
+        <span class="t-sub">DataCamp: Data Manipulation in SQL · Introduction to Tableau ·
+          Analyzing Data in Tableau · Creating &amp; Analyzing Dashboards in Tableau</span>
+        <span class="t-sub">Microsoft &amp; LinkedIn: Career Essentials in Data Analysis</span></div>
+      <div><span class="flag done">Completed</span></div>
     </div>
   </div>
 </section>
@@ -723,7 +748,7 @@ a:hover{text-decoration-color:var(--amber);}
         <span class="ch-v">/wasimahin</span>
         <span class="ch-go" aria-hidden="true">&rarr;</span>
       </a>
-      <a class="ch" href="WasiMahin_Resume.pdf?v=202612211625" download="WasiMahin_Resume.pdf">
+      <a class="ch" href="WasiMahin_Resume.pdf?v=202612231725" download="WasiMahin_Resume.pdf">
         <span class="ch-k">Résumé</span>
         <span class="ch-v">Download PDF</span>
         <span class="ch-go" aria-hidden="true">&rarr;</span>

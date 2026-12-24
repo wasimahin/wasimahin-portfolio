@@ -37,7 +37,7 @@
       "image": "https://wasimahin.com/og-image.jpg?v=20261001b",
       "inLanguage": "en-US",
       "datePublished": "2026-10-22",
-      "dateModified": "2026-10-22",
+      "dateModified": "2026-12-23",
       "author": {
         "@id": "https://wasimahin.com/#person"
       },
@@ -229,6 +229,20 @@ a:hover{text-decoration-color:var(--amber);}
 .split{display:grid;grid-template-columns:1fr 1fr;gap:clamp(14px,2vw,30px);}
 .split h3{font-family:'JetBrains Mono',monospace;font-size:11.5px;letter-spacing:.12em;
   text-transform:uppercase;color:var(--dim);font-weight:400;margin-bottom:10px;}
+.viz{margin-top:22px;max-width:640px;}
+.viz figcaption{color:var(--flap);font-weight:600;margin-bottom:12px;}
+.viz svg{display:block;width:100%;height:auto;font-family:'Space Grotesk',system-ui,sans-serif;font-size:13px;}
+.v-m,.v-d{fill:var(--flap-2);} .v-d{stroke:var(--steel);stroke-width:1.5;}
+.viz g:hover .v-m,.v-d:hover{fill:var(--flap);}
+.v-hit{fill:transparent;} .v-l{fill:var(--flap-2);} .v-v{fill:var(--flap);} .v-a{fill:var(--dim);font-size:12px;}
+.v-g{stroke:var(--rule);fill:none;} .v-ref{stroke:var(--dim);stroke-dasharray:4 4;fill:none;}
+.viz-n{margin-top:10px;font-size:13px;color:var(--dim);}
+.viz-t{margin-top:8px;font-size:13px;color:var(--dim);} .viz-t summary{cursor:pointer;padding-block:6px;}
+.viz-s{max-height:280px;overflow:auto;margin-top:6px;} .viz-t table{border-collapse:collapse;width:100%;}
+.viz-t th,.viz-t td{text-align:left;padding:4px 14px 4px 0;border-bottom:1px solid var(--rule);font-weight:400;}
+.viz-t th{color:var(--flap-2);}
+.demo{overflow-x:auto;margin-top:12px;padding:14px 16px;background:var(--steel-2);font-family:'JetBrains Mono',monospace;
+  font-size:12px;line-height:1.6;color:var(--flap-2);}
 .cs-links{margin-top:clamp(26px,4vh,44px);display:flex;flex-wrap:wrap;gap:10px 26px;}
 .cs-link{font-family:'JetBrains Mono',monospace;font-size:11.5px;letter-spacing:.09em;
   text-transform:uppercase;color:var(--amber);text-decoration:none;border-bottom:1px solid var(--edge);
@@ -263,7 +277,7 @@ a:hover{text-decoration-color:var(--amber);}
   <nav class="crumbs" aria-label="Breadcrumb"><a href="./">Wasi Mahin</a><span aria-hidden="true">/</span><a href="./#work">Work</a><span aria-hidden="true">/</span><span>Invoice automation</span></nav>
   <div class="cs-top"><span class="flag live flap">Live daily</span><span class="cs-kicker">Snehin Check Request Helper · Python · Built Mar–Apr 2026</span></div>
   <h1 class="flap">Invoice entry in Business Central, automated</h1>
-  <p class="cs-lede">The Snehin Check Request Helper reads vendor invoice PDFs from the check-request workflow at <b>Associated Students, Inc., CSULB</b> and enters them into <b>Microsoft Dynamics 365 Business Central</b>, field by field. No API was available, so it works the screen the way a person would. I built it and maintain it, and it runs every day in the Business Office.</p>
+  <p class="cs-lede">The Snehin Check Request Helper reads vendor invoice PDFs from the check-request workflow at <b>Associated Students, Inc., CSULB</b> and enters them into <b>Microsoft Dynamics 365 Business Central</b>, field by field. It uses no API: it types into the screen the way a person would. I built it and maintain it, and it runs every day in the Business Office.</p>
 
   <div class="kf">
     <div><span class="kf-n">~96%</span><span class="kf-l">less time per invoice</span></div>
@@ -284,7 +298,7 @@ a:hover{text-decoration-color:var(--amber);}
       <div class="sec-d">
         <div class="steps">
           <div><span>01</span><p><b>Read.</b> Layout-preserving extraction with <code>pdfplumber</code> and <code>PyMuPDF</code> pulls the vendor, invoice number, date, line items and totals from real, inconsistently formatted PDFs.</p></div>
-          <div><span>02</span><p><b>Check.</b> It flags invoices that were already entered, cleans and standardizes GL account codes, and shows every parsed field in a review panel before anything runs.</p></div>
+          <div><span>02</span><p><b>Check.</b> It blocks invoices that were already entered, cleans and standardizes GL account codes, and shows every parsed field in a review panel before anything runs.</p></div>
           <div><span>03</span><p><b>Enter.</b> One hotkey (<code>F8</code>) types the entry into Business Central in a configurable field order; <code>Alt+F8</code> runs vendor entry.</p></div>
           <div><span>04</span><p><b>Record.</b> It renames the source PDF to a standard name and writes a CSV log of every processed invoice for reconciliation and audit.</p></div>
         </div>
@@ -295,7 +309,7 @@ a:hover{text-decoration-color:var(--amber);}
       <div class="sec-d">
         <ul>
           <li><span>A person reviews every parsed field in the review panel before the entry runs.</span></li>
-          <li><span>Duplicate detection stops the same invoice going in twice.</span></li>
+          <li><span>An invoice that was already entered is blocked. A second entry needs a person to allow it, and the log records that. This is new in version 3.1.0; earlier versions only warned.</span></li>
           <li><span>A CSV log of every processed invoice supports reconciliation and audit.</span></li>
         </ul>
       </div>
