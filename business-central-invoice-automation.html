@@ -37,7 +37,7 @@
       "image": "https://wasimahin.com/og-image.jpg?v=20261001b",
       "inLanguage": "en-US",
       "datePublished": "2026-10-22",
-      "dateModified": "2026-12-23",
+      "dateModified": "2026-12-24",
       "author": {
         "@id": "https://wasimahin.com/#person"
       },
@@ -277,7 +277,7 @@ a:hover{text-decoration-color:var(--amber);}
   <nav class="crumbs" aria-label="Breadcrumb"><a href="./">Wasi Mahin</a><span aria-hidden="true">/</span><a href="./#work">Work</a><span aria-hidden="true">/</span><span>Invoice automation</span></nav>
   <div class="cs-top"><span class="flag live flap">Live daily</span><span class="cs-kicker">Snehin Check Request Helper · Python · Built Mar–Apr 2026</span></div>
   <h1 class="flap">Invoice entry in Business Central, automated</h1>
-  <p class="cs-lede">The Snehin Check Request Helper reads vendor invoice PDFs from the check-request workflow at <b>Associated Students, Inc., CSULB</b> and enters them into <b>Microsoft Dynamics 365 Business Central</b>, field by field. It uses no API: it types into the screen the way a person would. I built it and maintain it, and it runs every day in the Business Office.</p>
+  <p class="cs-lede">The Snehin Check Request Helper reads vendor invoice PDFs from the check-request workflow at <b>Associated Students, Inc., CSULB</b> and enters them into <b>Microsoft Dynamics 365 Business Central</b>, field by field. It uses no API: it types into the screen the way a person would. I designed and maintain it, and Claude, Anthropic's AI, wrote the code. It runs every day in the Business Office.</p>
 
   <div class="kf">
     <div><span class="kf-n">~96%</span><span class="kf-l">less time per invoice</span></div>
@@ -291,6 +291,27 @@ a:hover{text-decoration-color:var(--amber);}
       <h2>The problem</h2>
       <div class="sec-d">
         <p>Every check request arrives as a PDF. Someone had to read it and type each field into Business Central: vendor, invoice number, date, GL account, department, amount and description. That took <b>3–5 minutes an invoice</b> and <b>200–400+ keystrokes</b>, for an office that serves <b>500+ campus organizations</b>.</p>
+      </div>
+    </section>
+    <section class="sec">
+      <h2>Who did what</h2>
+      <div class="sec-d">
+        <div class="split">
+          <div>
+            <h3>Me</h3>
+        <ul>
+          <li><span>The plan for the tool and how it carries out each entry.</span></li>
+          <li><span>How every input and output is handled, from the fields on the invoice to the fields in Business Central.</span></li>
+          <li><span>Training the tool on the office's documents.</span></li>
+        </ul>
+          </div>
+          <div>
+            <h3>Claude</h3>
+        <ul>
+          <li><span>All the code.</span></li>
+        </ul>
+          </div>
+        </div>
       </div>
     </section>
     <section class="sec">
@@ -318,6 +339,12 @@ a:hover{text-decoration-color:var(--amber);}
       <h2>Built for the office</h2>
       <div class="sec-d">
         <p>The people who use it aren't developers, so it's a desktop app with a dark interface, a color-coded live log of every parse, entry and error, and two hotkeys that work from anywhere on screen.</p>
+      </div>
+    </section>
+    <section class="sec">
+      <h2>Why it uses no API</h2>
+      <div class="sec-d">
+        <p>The office couldn't use the Business Central API when I planned this tool. When it can, I'll update the tool to use it.</p>
       </div>
     </section>
     <section class="sec">

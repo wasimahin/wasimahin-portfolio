@@ -37,7 +37,7 @@
       "image": "https://wasimahin.com/og-image.jpg?v=20261001b",
       "inLanguage": "en-US",
       "datePublished": "2026-10-22",
-      "dateModified": "2026-12-23",
+      "dateModified": "2026-12-24",
       "author": {
         "@id": "https://wasimahin.com/#person"
       },
@@ -277,7 +277,7 @@ a:hover{text-decoration-color:var(--amber);}
   <nav class="crumbs" aria-label="Breadcrumb"><a href="./">Wasi Mahin</a><span aria-hidden="true">/</span><a href="./#work">Work</a><span aria-hidden="true">/</span><span>Journal entry automation</span></nav>
   <div class="cs-top"><span class="flag live flap">Live daily</span><span class="cs-kicker">BC Journal Entry Bot · Python · Built Apr–May 2026</span></div>
   <h1 class="flap">Journal entries in Business Central, automated</h1>
-  <p class="cs-lede">The BC Journal Entry Bot reads <b>DocuSign journal-entry PDFs</b> and <b>CashNet Excel files</b>, turns them into debit and credit lines, checks that they balance, and enters them into <b>Microsoft Dynamics 365 Business Central</b> without an API. I built it and maintain it in daily use at the Business Office of Associated Students, Inc., CSULB.</p>
+  <p class="cs-lede">The BC Journal Entry Bot reads <b>DocuSign journal-entry PDFs</b> and <b>CashNet Excel files</b>, turns them into debit and credit lines, checks that they balance, and enters them into <b>Microsoft Dynamics 365 Business Central</b> without an API. I designed and maintain it, and Claude, Anthropic's AI, wrote the code. The Business Office of Associated Students, Inc., CSULB uses it every day.</p>
 
   <div class="kf">
     <div><span class="kf-n">Up to 95%</span><span class="kf-l">less journal-entry time</span></div>
@@ -291,6 +291,27 @@ a:hover{text-decoration-color:var(--amber);}
       <h2>The problem</h2>
       <div class="sec-d">
         <p>A multi-line journal entry meant moving through Business Central field by field for every line: account, department, description, debit, credit, comment and object code. A long one took <b>10–15 minutes</b> and <b>100–300+ keystrokes</b>.</p>
+      </div>
+    </section>
+    <section class="sec">
+      <h2>Who did what</h2>
+      <div class="sec-d">
+        <div class="split">
+          <div>
+            <h3>Me</h3>
+        <ul>
+          <li><span>The plan for the tool and how it carries out each entry.</span></li>
+          <li><span>How every input and output is handled, from the two source formats to the lines in Business Central.</span></li>
+          <li><span>Training the tool on the office's documents.</span></li>
+        </ul>
+          </div>
+          <div>
+            <h3>Claude</h3>
+        <ul>
+          <li><span>All the code.</span></li>
+        </ul>
+          </div>
+        </div>
       </div>
     </section>
     <section class="sec">
@@ -324,6 +345,12 @@ a:hover{text-decoration-color:var(--amber);}
   1010            Cash                                  890.00
   Total                                       900.00    890.00
   BLOCKED: Debits $900.00 and credits $890.00 differ by $10.00.</pre>
+      </div>
+    </section>
+    <section class="sec">
+      <h2>Why it uses no API</h2>
+      <div class="sec-d">
+        <p>The office couldn't use the Business Central API when I planned this tool. When it can, I'll update the tool to use it.</p>
       </div>
     </section>
     <section class="sec">
